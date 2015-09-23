@@ -56,6 +56,9 @@ Adds records to the ElasticSearch data along with the `DoxUniqueLookup` entity.
 
 A represents a transformation of the *Content* that is stored in the index for searches.
 
+### Lookup Key
+
+
 ### Primary key
 
 Primary keys in DoxDB will be `long` values.  These are meant to be internal and not exposed outside the internal implementation.  The `DoxID` is what is exposed to the API.
@@ -74,19 +77,15 @@ see *Collection*
 
 ### Unique Lookup key
 
-`varchar(256)`
-
-For a given `Dox` record, this key allows for queries against an application specific lookup calculations against a specific *Collection*
-
-    @UniqueConstraint(columnNames = {"collection", "key"})
-
-*This may create migration issues.*
+see *Lookup key*
 
 ### Unique Lookup Name
 
+see *Lookup Name*
+
 ### *Unique Name*
 
-see *Unique Lookup Name*
+see *Lookup Name*
 
 ### Version
 
