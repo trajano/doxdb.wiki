@@ -24,6 +24,16 @@ Name of the collection.
 
 A JSON Schema that is associated with *Collection*.  There is always a *current version* of the Collection Schema associated with a *Collection*
 
+### Collection Schema Version
+
+`integer`
+
+A version number for the schema.
+
+### *Collection Version*
+
+see *Collection Schema Version*
+
 ### Content
 
 Represents the user visible data for a specific `Dox` record.
@@ -49,6 +59,10 @@ A represents a transformation of the *Content* that is stored in the index for s
 ### Primary key
 
 Primary keys in DoxDB will be `long` values.  These are meant to be internal and not exposed outside the internal implementation.  The `DoxID` is what is exposed to the API.
+
+### *Schema Version*
+
+see *Collection Schema Version*
 
 ### Tombstone
 
