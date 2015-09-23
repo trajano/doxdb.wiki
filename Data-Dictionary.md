@@ -14,6 +14,12 @@ Note elements that are *italicized* should not be used in the API.  The proper t
 
 A group of related documents.  This would have a set of *Collection Schema* associated with it
 
+### Collection Name
+
+`varchar(256)`
+
+Name of the collection.
+
 ### Collection Schema
 
 A JSON Schema that is associated with *Collection*.  There is always a *current version* of the Collection Schema associated with a *Collection*
