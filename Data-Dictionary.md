@@ -106,12 +106,6 @@ see *Lookup Name*
 
 Optimistic locking version.  Only used in JPA entities.
 
-## JPA Entities
-* Dox
-* DoxOob - Out of Band data
-* DoxTombstone - 
-* DoxUniqueLookup
-
 ## External Data Dictionary
 * JSON Schema
 * JPA Entity
