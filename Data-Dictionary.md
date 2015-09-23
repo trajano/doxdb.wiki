@@ -28,6 +28,8 @@ Represents a single document record consisting of meta data and content.
 
 ### DoxID
 
+`char(32)`
+
 Unique business key for the `Dox` records.
 
 ### Index (v)
