@@ -80,6 +80,10 @@ For a given `Dox` record, this key allows for queries against an application spe
 
 *This may create migration issues.*
 
+### Version
+
+Optimistic locking version.  Only used in JPA entities.
+
 ## JPA Entities
 * Dox
 * DoxOob - Out of Band data
