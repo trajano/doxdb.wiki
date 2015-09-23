@@ -16,7 +16,7 @@ A group of related documents.  This would have a set of *Collection Schema* asso
 
 ### Collection Name
 
-`varchar(256)`
+`varchar(64)`
 
 Name of the collection.
 
@@ -72,9 +72,17 @@ For a given `Dox` record, this key allows for queries against an application spe
 
 Name of the lookup, found in the `DoxUnique` entity or `DoxLookup` entity.
 
+### *Name*
+
+see *Collection Name*, *Lookup Name*, *Oob Name*
+
+`varchar(64)`
+
+Do not use this as a field name.
+
 ### Primary key
 
-Primary keys in DoxDB will be `long` values.  These are meant to be internal and not exposed outside the internal implementation.  The `DoxID` is what is exposed to the API.
+Primary keys in DoxDB will be `long` values.  These are meant to be internal and not exposed outside the internal implementation.  The `DoxID` is what is exposed to the API.  Primary keys will always have the `id` variable name.
 
 ### *Schema Version*
 
