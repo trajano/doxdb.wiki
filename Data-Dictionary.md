@@ -74,13 +74,23 @@ see *Collection*
 
 ### Unique Lookup key
 
+`varchar(256)`
+
 For a given `Dox` record, this key allows for queries against an application specific lookup calculations against a specific *Collection*
 
     @UniqueConstraint(columnNames = {"collection", "key"})
 
 *This may create migration issues.*
 
+### Unique Lookup Name
+
+### *Unique Name*
+
+see *Unique Lookup Name*
+
 ### Version
+
+`integer`
 
 Optimistic locking version.  Only used in JPA entities.
 
