@@ -58,6 +58,19 @@ A represents a transformation of the *Content* that is stored in the index for s
 
 ### Lookup Key
 
+`varchar(256)`
+
+For a given `Dox` record, this key allows for queries against an application specific lookup calculations against a specific *Collection*
+
+    @UniqueConstraint(columnNames = {"collection", "key"})
+
+*This may create migration issues.*
+
+### Lookup Name
+
+`varchar(64)`
+
+Name of the lookup, found in the `DoxUnique` entity or `DoxLookup` entity.
 
 ### Primary key
 
