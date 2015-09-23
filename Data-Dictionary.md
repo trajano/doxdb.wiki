@@ -1,0 +1,71 @@
+# DoxDB Data Dictionary
+
+The purpose of this document is to define the names of the data elements used in DoxDB to provide a consistent naming convention for the API.
+
+## Objectives
+
+Use MongoDB as the API basis.  DoxDB is close to MongoDB in terms of use.
+
+## API Dictionary
+
+Note elements that are *italicized* should not be used in the API.  The proper term will be referred.
+
+### Collection
+
+A group of related documents.  This would have a set of *Collection Schema* associated with it
+
+### Collection Schema
+
+A JSON Schema that is associated with *Collection*.  There is always a *current version* of the Collection Schema associated with a *Collection*
+
+### Content
+
+Represents the user visible data for a specific `Dox` record.
+
+### Dox
+
+Represents a single document record consisting of meta data and content.
+
+### DoxID
+
+Unique business key for the `Dox` records.
+
+### Index (v)
+
+Adds records to the ElasticSearch data along with the `DoxUniqueLookup` entity.
+
+### Index View
+
+A represents a transformation of the *Content* that is stored in the index for searches.
+
+### Primary key
+
+Primary keys in DoxDB will be `long` values.  These are meant to be internal and not exposed outside the internal implementation.  The `DoxID` is what is exposed to the API.
+
+### Tombstone
+
+This can be thought of as the recycling bin for the `Dox` records.  For audit purposes, records that have been physically deleted from the `Dox` tables are copied to the `DoxTombstone` table before being deleted.
+
+### *Type*
+
+see *Collection*
+
+### Unique Lookup key
+
+For a given `Dox` record, this key allows for queries against an application specific lookup calculations against a specific *Collection*
+
+    @UniqueConstraint(columnNames = {"collection", "key"})
+
+*This may create migration issues.*
+
+## JPA Entities
+* Dox
+* DoxOob - Out of Band data
+* DoxTombstone - 
+* DoxUniqueLookup
+
+## External Data Dictionary
+* JSON Schema
+* JPA Entity
+* XML Schema
+
