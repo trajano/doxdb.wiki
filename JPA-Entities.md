@@ -1,4 +1,4 @@
-[[images/er-diagram.png]]
+![ER Diagram](images/er-diagram.png)
 # Dox
 # DoxLookup
 # DoxOob 
