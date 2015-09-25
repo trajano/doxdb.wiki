@@ -42,11 +42,11 @@ Represents the user visible data for a specific `Dox` record.
 
 Represents a single document record consisting of meta data and content.
 
-### DoxID
+### Dox ID
 
 `char(32)`
 
-Unique business key for the `Dox` records.  When used as a variable name use `doxId`.
+Unique business key for the `Dox` records.  When used as a variable name use `doxId`, when used as a description use `Dox ID`.  The class is `DoxID`
 
 ### Index (v)
 
