@@ -46,7 +46,7 @@ Represents a single document record consisting of meta data and content.
 
 `char(32)`
 
-Unique business key for the `Dox` records.
+Unique business key for the `Dox` records.  When used as a variable name use `doxId`.
 
 ### Index (v)
 
