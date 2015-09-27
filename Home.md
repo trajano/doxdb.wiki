@@ -1,6 +1,6 @@
-DoxDB
+# DoxDB
 
-# Features
+## Features
 
 Note: These are already implemented.
 
