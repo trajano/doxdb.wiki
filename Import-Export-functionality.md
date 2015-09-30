@@ -10,7 +10,7 @@
 
 * Allow for REST API and control access using the `AccessControl` interface.  Probably not because JAX-RS does not support streaming input as part of the standard.  However, this can still work for exports as it supports streaming output.
 
-* Allow for Servlet API and control access using the `AccessControl` interface.  Doable and probably limit it for just the import.  Or just don't.
+* Allow for Servlet API and control access using the `AccessControl` interface.  Doable and probably limit it for just the import.  Or just don't support imports altogether.  Uploading a file over HTTP is very inefficient, instead just provide some sort of code to load the data via the file system.  Perhaps have a web service that takes as input a local file system folder and load the contents from there.
 
 * Import will wipe out all data before import or at least require the tables to be empty first?  Probably safer that way otherwise we'd have to deal with merging of data.
 
