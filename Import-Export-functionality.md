@@ -6,11 +6,15 @@
 
 * Exports can also be done on a live system and be filtered by `lastUpdatedOn` to write to a file system that is backed up.
 
+* Exports use the following convention where `[..]` represents two characters of the doxid
+
+    [collectionName]/[..]/[..]/[..]/[doxid].mime
+
 * Imports will commit per *n* dox.
 
 * Imports have to run within the container in order to ensure the onCreate events get executed.
 
-* The imports will go in the order of the file names in the folder.
+* The imports will go in the order of the file names in the folder.  So if there's dependencies between the collections during the onCreate, the collectionName needs to be changed accordingly.
 
 ## Alternative thoughts
 
