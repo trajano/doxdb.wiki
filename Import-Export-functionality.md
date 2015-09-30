@@ -8,7 +8,7 @@
 
 * Exports use the following convention where `[..]` represents two characters of the doxid
 
-    [collectionName]/[..]/[..]/[..]/[doxid].mime
+`[collectionName]/[..]/[..]/[..]/[doxid].mime`
 
 * Imports will commit per *n* dox.
 
