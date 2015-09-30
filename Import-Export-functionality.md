@@ -6,6 +6,8 @@
 
 * Exports can also be done on a live system and be filtered by `lastUpdatedOn` to write to a file system that is backed up.
 
+* Imports will autocommit per dox.
+
 ## Alternative thoughts
 
 * Allow for REST API and control access using the `AccessControl` interface.  Probably not because JAX-RS does not support streaming input as part of the standard.  However, this can still work for exports as it supports streaming output.
@@ -34,7 +36,7 @@ The content of the main document is `application/json` format and the meta data 
 | `Collection-Schema` | | Main |
 | `Collection-Schema-Version` | | Main |
 | `Content-Type` | Should be `application/json` for the main content and `application/octet-stream` for the OOB | Main/OOB |
-| `Content-ID` | Only applies to the OOB data.  This maps to the `OobName` | OOB |
+| *fileName* | This maps to the `OobName` or the 'DoxID' | Main/OOB |
 
 ## Reference
 
