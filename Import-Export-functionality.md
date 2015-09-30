@@ -6,6 +6,16 @@
 
 * Exports can also be done on a live system and be filtered by `lastUpdatedOn` to write to a file system that is backed up.
 
+## Alternative thoughts
+
+* Allow for REST API and control access using the `AccessControl` interface.  Probably not because JAX-RS does not support streaming input as part of the standard.  However, this can still work for exports as it supports streaming output.
+
+* Allow for Servlet API and control access using the `AccessControl` interface.  Doable and probably limit it for just the import.  Or just don't.
+
+* Import will wipe out all data before import or at least require the tables to be empty first?  Probably safer that way otherwise we'd have to deal with merging of data.
+
+* Create a new table called `DoxFile` which is meant to store files for download.  In which case the exports would be done using ZIP files.  However we need to address the notion that we have a limit on the size of a LOB.  Probably not going to do this as JPA does not provide a streaming API and will drain the memory.
+
 ## Data File format
 
 One Multipart MIME encoded file per DOX.
