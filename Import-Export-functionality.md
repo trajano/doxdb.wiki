@@ -28,6 +28,8 @@
 
 * Import will only do dox and doxoob tables and perhaps the lookup and search indexing, but will not do the onCreate operations?  onCreate would really require an EJB Container and customizations.  However, the logic to deal with it may vary dramatically between applications.  
 
+* Import to be done using an import endpoint, one dox at a time.  This will allow executing the onCreate method if needed.
+
 * It will be done using command line and run using EclipseLink as the JPA provider.
 
 ## Data File format
