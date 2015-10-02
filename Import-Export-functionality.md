@@ -26,6 +26,10 @@
 
 * Create a new table called `DoxFile` which is meant to store files for download.  In which case the exports would be done using ZIP files.  However we need to address the notion that we have a limit on the size of a LOB.  Probably not going to do this as JPA does not provide a streaming API and will drain the memory.
 
+* Import will only do dox and doxoob tables and perhaps the lookup and search indexing, but will not do the onCreate operations?  onCreate would really require an EJB Container and customizations.  However, the logic to deal with it may vary dramatically between applications.  
+
+* It will be done using command line and run using EclipseLink as the JPA provider.
+
 ## Data File format
 
 One Multipart MIME encoded file per DOX.
