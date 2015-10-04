@@ -16,7 +16,7 @@ A group of related documents.  This would have a set of *Collection Schema* asso
 
 ### Collection Name
 
-`varchar(64)`
+`varchar(32)`
 
 Name of the collection.
 
