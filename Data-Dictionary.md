@@ -46,7 +46,9 @@ Represents a single document record consisting of meta data and content.
 
 `char(32)`
 
-Unique business key for the `Dox` records.  When used as a variable name use `doxId`, when used as a description use `Dox ID`.  The class is `DoxID`
+Unique business key for the `Dox` records.  When used as a variable name use `doxId`, when used as a description use `Dox ID`.  The class is `DoxID`  
+
+It consists of a fixed number of characters from the set `0123456789abcdefghijklmnopqrstuvwxyz` (all numbers and lower case characters).  This allows file names based on the Dox ID to work in any file system including case insensitive ones.
 
 ### Index (v)
 
@@ -58,7 +60,7 @@ A represents a transformation of the *Content* that is stored in the index for s
 
 ### Lookup Key
 
-`varchar(256)`
+`varchar(128)`
 
 For a given `Dox` record, this key allows for queries against an application specific lookup calculations against a specific *Collection*
 
@@ -68,7 +70,7 @@ For a given `Dox` record, this key allows for queries against an application spe
 
 ### Lookup Name
 
-`varchar(64)`
+`varchar(32)`
 
 Name of the lookup, found in the `DoxUnique` entity or `DoxLookup` entity.
 
@@ -76,7 +78,7 @@ Name of the lookup, found in the `DoxUnique` entity or `DoxLookup` entity.
 
 see *Collection Name*, *Lookup Name*, *Oob Name*
 
-`varchar(64)`
+`varchar(32)`
 
 Do not use this as a field name.
 
