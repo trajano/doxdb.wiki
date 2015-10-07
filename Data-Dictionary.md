@@ -50,6 +50,12 @@ Unique business key for the `Dox` records.  When used as a variable name use `do
 
 It consists of a fixed number of characters from the set `0123456789abcdefghijklmnopqrstuvwxyz` (all numbers and lower case characters).  This allows file names based on the Dox ID to work in any file system including case insensitive ones.
 
+### Dox Record ID
+
+`long`
+
+This is the primary key for the `Dox` table.  When referring to a `Dox` record key in the data structures where a more descriptive name is not available, use `doxRecordId`
+
 ### Index (v)
 
 Adds records to the ElasticSearch data along with the `DoxUniqueLookup` entity.
